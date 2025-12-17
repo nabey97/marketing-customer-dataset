@@ -1,0 +1,201 @@
+Customer_ID,Gender,Age,Income,Education,Purchase_Frequency,Satisfaction,Loyalty,Product_Quality,Purchase_Intention
+1,Male,49,147858.0,Postgraduate,18,4.0,4,3,5
+2,Female,56,96235.0,Postgraduate,8,5.0,4,1,1
+3,Male,49,84240.0,Postgraduate,9,2.0,5,3,1
+4,Male,21,95726.0,Bachelor,7,2.0,5,5,4
+5,Male,47,40492.0,Postgraduate,1,3.0,2,4,5
+6,Female,54,145668.0,Postgraduate,3,3.0,1,3,2
+7,Male,40,131279.0,Postgraduate,13,,4,2,3
+8,Male,56,36102.0,Diploma,17,5.0,2,5,1
+9,Male,62,80336.0,Bachelor,1,4.0,1,5,3
+10,Female,32,148015.0,Postgraduate,6,2.0,3,3,3
+11,Male,60,115314.0,High School,6,1.0,5,3,4
+12,Male,46,56641.0,High School,12,1.0,1,4,5
+13,Male,53,64584.0,High School,13,2.0,3,1,1
+14,Male,30,62745.0,Bachelor,13,4.0,1,3,3
+15,Female,49,53093.0,Bachelor,15,1.0,5,3,1
+16,Male,24,96105.0,High School,16,1.0,5,2,2
+17,Female,39,133746.0,Postgraduate,11,,2,5,4
+18,Female,45,130199.0,Bachelor,5,4.0,4,1,2
+19,Female,19,81885.0,High School,4,1.0,1,2,1
+20,Male,59,66631.0,High School,3,4.0,1,4,1
+21,Female,62,141217.0,Postgraduate,19,2.0,3,4,5
+22,Male,23,102991.0,Diploma,18,3.0,5,3,3
+23,Female,45,34014.0,Bachelor,15,1.0,1,3,3
+24,Female,45,41093.0,Postgraduate,9,,5,4,2
+25,Female,61,48070.0,High School,17,2.0,1,3,4
+26,Female,61,65777.0,High School,14,4.0,2,1,3
+27,Female,37,86958.0,Postgraduate,15,,4,3,5
+28,Female,47,112074.0,Bachelor,1,1.0,1,5,2
+29,Female,28,40729.0,Diploma,3,4.0,5,3,2
+30,Female,45,129713.0,Diploma,16,3.0,2,2,5
+31,Male,42,75017.0,High School,11,2.0,1,1,4
+32,Male,56,96320.0,Bachelor,12,1.0,3,2,5
+33,Female,50,57751.0,Diploma,10,5.0,4,2,4
+34,Female,18,136400.0,Bachelor,16,4.0,1,5,5
+35,Female,44,135864.0,Bachelor,8,2.0,2,1,5
+36,Male,30,108069.0,High School,6,2.0,3,1,1
+37,Female,58,135647.0,Diploma,12,3.0,2,1,2
+38,Male,20,135510.0,Postgraduate,8,3.0,2,1,5
+39,Male,56,84748.0,High School,4,5.0,3,1,5
+40,Male,23,35801.0,Diploma,8,5.0,2,5,3
+41,Male,25,49190.0,Diploma,18,1.0,3,3,2
+42,Male,44,79689.0,Diploma,5,1.0,1,2,3
+43,Female,26,134290.0,Diploma,9,5.0,3,1,2
+44,Female,54,80993.0,Diploma,4,5.0,3,3,3
+45,Female,50,59592.0,Bachelor,17,4.0,4,3,5
+46,Female,59,40647.0,High School,9,3.0,3,2,5
+47,Female,61,38716.0,Bachelor,1,1.0,3,5,1
+48,Male,41,118891.0,Postgraduate,13,3.0,1,4,3
+49,Female,32,117545.0,Diploma,16,3.0,4,4,4
+50,Female,49,147638.0,High School,13,5.0,5,3,1
+51,Male,49,119912.0,Diploma,14,4.0,1,2,3
+52,Female,41,140627.0,High School,3,2.0,1,4,3
+53,Male,58,100316.0,Bachelor,6,4.0,5,3,1
+54,Female,29,32368.0,High School,18,4.0,3,5,5
+55,Male,56,107575.0,Postgraduate,19,3.0,2,4,3
+56,Female,19,36655.0,Postgraduate,5,4.0,4,3,5
+57,Female,20,136477.0,High School,15,1.0,2,3,1
+58,Male,54,100031.0,High School,2,3.0,5,1,5
+59,Male,34,106429.0,High School,10,1.0,1,5,2
+60,Male,19,121083.0,High School,18,2.0,1,1,4
+61,Male,19,117922.0,Postgraduate,13,3.0,4,2,3
+62,Male,45,85766.0,Diploma,5,2.0,1,1,4
+63,Male,40,43403.0,High School,1,3.0,1,1,5
+64,Male,54,62097.0,High School,1,5.0,4,4,3
+65,Male,49,108657.0,Postgraduate,18,4.0,4,3,5
+66,Female,50,40966.0,Postgraduate,15,5.0,5,5,2
+67,Female,18,129157.0,Bachelor,17,2.0,1,1,1
+68,Male,36,148834.0,High School,11,4.0,1,5,3
+69,Female,19,123848.0,Bachelor,17,3.0,5,1,2
+70,Female,61,82921.0,Postgraduate,13,4.0,3,2,2
+71,Female,43,79726.0,Postgraduate,1,1.0,3,1,3
+72,Female,49,80300.0,Diploma,2,4.0,3,4,5
+73,Male,23,52677.0,High School,9,1.0,5,3,2
+74,Female,49,85609.0,Bachelor,3,4.0,1,2,4
+75,Male,21,126825.0,Postgraduate,1,1.0,5,1,2
+76,Female,28,86661.0,Postgraduate,16,2.0,5,5,5
+77,Female,34,61024.0,Bachelor,6,5.0,3,2,5
+78,Female,55,138211.0,Diploma,17,3.0,2,2,4
+79,Male,41,100313.0,Postgraduate,5,4.0,1,1,2
+80,Female,22,83006.0,High School,5,5.0,3,2,5
+81,Male,51,125285.0,Postgraduate,6,3.0,2,5,3
+82,Female,23,45338.0,High School,3,3.0,2,2,1
+83,Male,39,98027.0,Bachelor,5,1.0,4,5,1
+84,Female,28,122772.0,High School,5,2.0,1,1,1
+85,Male,33,,Bachelor,10,2.0,2,3,2
+86,Male,50,110135.0,High School,10,5.0,3,2,4
+87,Female,26,49508.0,Bachelor,19,2.0,4,3,5
+88,Male,23,33051.0,High School,17,4.0,1,5,3
+89,Female,33,78747.0,Diploma,14,2.0,5,2,3
+90,Female,46,144692.0,High School,9,5.0,3,4,2
+91,Female,20,117142.0,High School,14,2.0,2,3,1
+92,Female,37,117235.0,Diploma,1,4.0,2,2,2
+93,Female,53,84021.0,Postgraduate,19,1.0,3,3,4
+94,Female,36,,Postgraduate,13,5.0,2,2,4
+95,Female,43,88335.0,High School,13,1.0,4,1,5
+96,Female,20,86179.0,Diploma,4,1.0,1,3,5
+97,Female,36,62093.0,High School,1,1.0,4,4,4
+98,Female,37,,Bachelor,17,3.0,2,4,4
+99,Female,49,110738.0,Bachelor,8,3.0,5,5,4
+100,Male,24,69734.0,High School,2,1.0,1,2,2
+101,Male,58,102615.0,Postgraduate,8,5.0,1,3,4
+102,Female,50,103523.0,Postgraduate,7,4.0,3,5,3
+103,Female,57,135103.0,High School,2,4.0,3,3,1
+104,Female,56,124476.0,High School,3,2.0,5,2,4
+105,Female,35,,Bachelor,18,5.0,1,4,1
+106,Female,57,47019.0,Postgraduate,12,3.0,5,1,2
+107,Female,18,,High School,1,1.0,3,4,1
+108,Female,28,113613.0,Bachelor,12,2.0,3,5,2
+109,Female,45,121794.0,Postgraduate,5,4.0,1,1,3
+110,Male,42,116672.0,Diploma,17,3.0,4,5,2
+111,Female,40,103847.0,Bachelor,16,3.0,2,2,2
+112,Male,48,112750.0,Postgraduate,15,1.0,3,1,5
+113,Female,47,109634.0,Postgraduate,15,4.0,3,5,4
+114,Female,59,58251.0,Bachelor,5,5.0,4,2,4
+115,Male,52,133481.0,Diploma,14,3.0,4,4,3
+116,Female,24,142566.0,Bachelor,2,1.0,5,2,3
+117,Male,33,55945.0,Postgraduate,11,,5,3,4
+118,Female,43,120852.0,High School,19,4.0,2,2,5
+119,Female,19,62217.0,High School,7,3.0,2,2,4
+120,Male,18,38308.0,Bachelor,6,5.0,1,3,5
+121,Female,29,35949.0,Postgraduate,2,5.0,5,5,3
+122,Male,22,81990.0,High School,6,,3,5,1
+123,Female,54,31150.0,Postgraduate,18,3.0,5,2,3
+124,Male,49,119480.0,Bachelor,2,3.0,3,3,3
+125,Male,26,130235.0,High School,18,2.0,4,3,2
+126,Female,58,,Postgraduate,15,4.0,5,4,2
+127,Female,52,146352.0,High School,19,1.0,4,5,2
+128,Male,36,96617.0,Bachelor,2,5.0,2,1,2
+129,Female,33,124841.0,Postgraduate,6,2.0,2,5,5
+130,Female,20,46896.0,High School,1,1.0,1,5,4
+131,Female,37,76175.0,Bachelor,15,2.0,5,4,1
+132,Male,41,37805.0,High School,10,3.0,4,1,3
+133,Male,50,35237.0,High School,19,5.0,3,4,5
+134,Male,41,145247.0,Diploma,17,1.0,2,1,1
+135,Male,28,50056.0,Diploma,5,1.0,2,2,5
+136,Male,25,75543.0,Bachelor,4,1.0,3,1,5
+137,Male,53,86556.0,Diploma,10,1.0,4,4,3
+138,Male,55,144548.0,Bachelor,17,1.0,4,5,4
+139,Male,57,141488.0,Diploma,10,2.0,5,1,2
+140,Male,37,33343.0,High School,17,,5,1,4
+141,Female,52,43500.0,Bachelor,5,3.0,1,3,3
+142,Male,42,83222.0,Bachelor,2,3.0,2,5,3
+143,Female,52,59375.0,High School,6,3.0,5,2,3
+144,Female,42,39662.0,Bachelor,2,3.0,4,4,1
+145,Female,46,46964.0,Bachelor,13,2.0,3,2,4
+146,Male,35,143429.0,Diploma,11,4.0,4,5,4
+147,Male,63,89638.0,Bachelor,11,5.0,2,1,5
+148,Male,35,103666.0,Postgraduate,16,1.0,4,1,5
+149,Male,19,115067.0,High School,11,4.0,1,5,5
+150,Female,52,148937.0,Diploma,19,3.0,2,1,3
+151,Male,33,97215.0,Diploma,15,4.0,3,1,4
+152,Male,58,99042.0,Postgraduate,16,5.0,1,1,3
+153,Male,53,43284.0,High School,11,1.0,2,4,1
+154,Male,50,102789.0,High School,16,1.0,3,4,5
+155,Male,21,114664.0,Diploma,8,5.0,1,3,3
+156,Female,50,123468.0,Bachelor,4,5.0,1,2,3
+157,Male,31,91389.0,Diploma,8,3.0,2,5,1
+158,Female,38,39435.0,High School,4,,5,5,2
+159,Male,37,84340.0,Postgraduate,3,4.0,1,5,4
+160,Female,25,74078.0,Diploma,3,,1,3,2
+161,Male,24,108832.0,High School,18,2.0,3,4,5
+162,Male,20,81293.0,Diploma,19,5.0,4,3,3
+163,Female,34,125981.0,Bachelor,19,3.0,2,5,1
+164,Female,50,108781.0,Diploma,5,2.0,2,2,1
+165,Female,29,90403.0,Diploma,18,1.0,5,1,4
+166,Male,39,59124.0,High School,10,5.0,5,4,2
+167,Female,39,125435.0,High School,6,4.0,2,4,4
+168,Male,63,73919.0,High School,1,5.0,5,3,3
+169,Male,47,138761.0,Diploma,5,4.0,3,4,4
+170,Female,55,65247.0,Bachelor,9,5.0,2,5,1
+171,Female,55,124758.0,Postgraduate,12,5.0,5,5,1
+172,Male,62,121747.0,Postgraduate,14,5.0,2,3,5
+173,Male,25,,High School,2,4.0,4,5,5
+174,Female,44,86573.0,High School,17,4.0,1,2,3
+175,Female,44,,Diploma,14,5.0,2,3,2
+176,Female,51,132756.0,Postgraduate,13,2.0,1,2,4
+177,Male,38,56646.0,High School,9,3.0,5,1,3
+178,Male,47,134185.0,Bachelor,15,3.0,1,2,5
+179,Male,50,53049.0,Bachelor,15,3.0,2,1,4
+180,Male,45,109605.0,High School,11,4.0,4,1,5
+181,Male,64,128116.0,High School,16,4.0,5,2,4
+182,Male,50,127379.0,Postgraduate,17,2.0,2,3,2
+183,Female,22,98385.0,Postgraduate,4,3.0,5,5,3
+184,Male,36,70158.0,Diploma,1,3.0,3,5,4
+185,Male,21,95417.0,Postgraduate,8,5.0,1,1,1
+186,Male,52,53289.0,Bachelor,17,4.0,3,1,1
+187,Female,34,140226.0,Bachelor,3,3.0,2,3,4
+188,Male,61,130793.0,High School,15,2.0,4,4,4
+189,Male,45,39823.0,Postgraduate,15,2.0,5,2,4
+190,Female,47,90160.0,Diploma,14,3.0,1,1,1
+191,Male,46,,Bachelor,14,4.0,5,5,1
+192,Male,63,39540.0,Bachelor,2,2.0,2,3,4
+193,Male,23,46364.0,Diploma,13,,5,2,5
+194,Male,52,34611.0,Diploma,14,2.0,1,3,5
+195,Male,58,57663.0,Bachelor,19,1.0,2,2,2
+196,Female,54,81991.0,Bachelor,7,1.0,5,2,3
+197,Female,41,,Diploma,3,4.0,4,1,5
+198,Female,46,134182.0,Bachelor,15,3.0,2,3,1
+199,Male,63,60977.0,High School,14,4.0,2,3,5
+200,Male,48,124704.0,High School,11,4.0,4,5,2
